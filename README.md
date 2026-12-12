@@ -21,8 +21,7 @@ Analysis of 40,000+ Indian domestic flights to find patterns in pricing, delays,
 - `Indian_Airlines_Dataset.csv` - Dataset used (40,000+ flights)
 
 ## Tools Used
-Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
-
+VS Code,Python, Pandas
 ## How to Run
 ```bash
 pip install pandas matplotlib seaborn
